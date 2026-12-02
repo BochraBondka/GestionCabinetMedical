@@ -1,0 +1,8 @@
+<h1>Ajouter une spécialité</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save</button>
+</form>
+<br>
+<a href="{% url 'listSpecialties' %}">Annuler</a>
